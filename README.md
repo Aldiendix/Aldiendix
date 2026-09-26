@@ -1,0 +1,17 @@
+# Aldiendix
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/Aldiendix?tab=repositories)
+[![Bittensor](https://img.shields.io/badge/Bittensor-subnet-111111?style=flat)](https://github.com/Aldiendix?tab=repositories)
+[![Profile](https://img.shields.io/badge/GitHub-Aldiendix-181717?style=flat&logo=github)](https://github.com/Aldiendix)
+
+## Projects
+
+[![nova-first](https://img.shields.io/badge/nova--first-Python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/Aldiendix/nova-first)
+[![nova-liger-h2](https://img.shields.io/badge/nova--liger--h2-Python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/Aldiendix/nova-liger-h2)
+[![TOM](https://img.shields.io/badge/TOM-repo-555555?style=flat)](https://github.com/Aldiendix/TOM)
+
+[![cascade](https://img.shields.io/badge/cascade-MIT-green?style=flat)](https://github.com/Aldiendix/cascade)
+[![SOMA](https://img.shields.io/badge/SOMA-MIT-green?style=flat)](https://github.com/Aldiendix/SOMA)
+[![apex parkour](https://img.shields.io/badge/apex--parkour-fork-orange?style=flat)](https://github.com/Aldiendix/apex-competition-humanoid-parkour)
+
+![GitHub stars](https://img.shields.io/github/stars/Aldiendix/SOMA?style=flat&label=SOMA%20stars)
