@@ -13,6 +13,7 @@ Our Bittensor mining results, told through public records: [**Mining-Success**](
 [![SN137 Prexon](https://img.shields.io/badge/SN137%20Prexon-3%20crowns-2ea44f?style=flat)](https://github.com/Aldiendix/Mining-Success/tree/main/sn137)
 [![SN68 NOVA](https://img.shields.io/badge/SN68%20NOVA-DPEX--DJA%20algorithm-2ea44f?style=flat)](https://github.com/Aldiendix/Mining-Success/tree/main/sn68)
 [![SN97 Distil](https://img.shields.io/badge/SN97%20Distil-4%20crowns-2ea44f?style=flat)](https://github.com/Aldiendix/Mining-Success/tree/main/sn97)
+[![SN1 Apex](https://img.shields.io/badge/SN1%20Apex-%231%2010%20times-2ea44f?style=flat)](https://github.com/Aldiendix/Mining-Success/tree/main/sn1)
 
 ## Projects
 
